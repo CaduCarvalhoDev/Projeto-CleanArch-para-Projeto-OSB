@@ -1,0 +1,13 @@
+# Pastas de build do .NET
+bin/
+obj/
+
+# Banco de dados SQLite (não deve subir)
+*.db
+*.db-shm
+*.db-wal
+
+# Configurações de usuário e IDE
+.vscode/
+.idea/
+*.user
